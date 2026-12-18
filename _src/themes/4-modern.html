@@ -1,0 +1,71 @@
+<!--HEAD-->
+<title>YAD EL · Modern</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Frank+Ruhl+Libre:wght@700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--surface:#fff;--paper:#f3f1ec;--ink:#0f0f0f;--soft:#565656;--line:#e4e2dc;
+  --accent:#8d6418;--accent2:#d4ac5c;--on-accent:#fff;--tint:#f6eedc;
+  --dark:#0f0f0f;--on-dark:#f5f3ee;--dark-soft:#a9a7a1;--dark-line:#2c2c2c;
+  --fh:Unbounded,system-ui,sans-serif;--fb:Inter,system-ui,sans-serif;--hw:500;--r:4px;--br:4px;--head-bg:rgba(255,255,255,.92)}
+h2{font-size:clamp(28px,3.6vw,44px);letter-spacing:-.01em}
+.hero{padding-top:clamp(40px,6vw,88px)}
+.greet{height:1.15em;overflow:hidden;font:700 clamp(40px,8.5vw,120px)/1.15 var(--fh);color:var(--accent2);letter-spacing:-.02em}
+.greet span{display:block;animation:cycle 12.5s cubic-bezier(.7,0,.3,1) infinite}
+@keyframes cycle{0%,16%{transform:translateY(0)}20%,36%{transform:translateY(-100%)}40%,56%{transform:translateY(-200%)}60%,76%{transform:translateY(-300%)}80%,96%{transform:translateY(-400%)}100%{transform:translateY(-500%)}}
+.hero h1{font-size:clamp(38px,6.6vw,96px);line-height:1;letter-spacing:-.03em;max-width:13ch;margin:6px 0 0}
+.hero-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:32px;align-items:end;margin-top:40px;padding-bottom:clamp(40px,6vw,72px);border-bottom:1px solid var(--line)}
+.hero .sub{color:var(--soft);font-size:18px;max-width:50ch}
+.ring{width:clamp(140px,18vw,220px);justify-self:end;display:block}
+.ring circle{stroke-dasharray:600;stroke-dashoffset:600;animation:draw 2.2s .3s ease forwards}
+.ring text{opacity:0;animation:fadein 1s 1.6s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fadein{to{opacity:1}}
+.marquee{overflow:hidden;background:var(--ink);color:var(--on-dark);padding:16px 0;white-space:nowrap}
+.marquee div{display:inline-flex;gap:48px;padding-right:48px;animation:slide 28s linear infinite;font:500 18px var(--fh)}
+.marquee b{color:var(--accent2);font-weight:500}
+@keyframes slide{to{transform:translateX(-50%)}}
+.tiles-band{background:var(--bg)}
+.tiles{gap:0;border-top:1px solid var(--ink)}
+.tile{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:28px 8px;background:none}
+.tile:hover{transform:none;box-shadow:none;background:var(--paper)}
+.tile .t-ico{border-radius:4px;background:none;border:1px solid var(--ink);color:var(--ink)}
+.tile b{font-size:20px}
+.tile[href="#donate"]{background:var(--ink);color:var(--on-dark)}
+.tile[href="#donate"] .t-ico{border-color:var(--accent2);color:var(--accent2);background:none}
+.verse blockquote{font-size:clamp(24px,3vw,36px);max-width:30ch}
+.s-thumb{background:var(--ink);color:var(--accent2)}
+.s-card[data-type=audio] .s-thumb{background:var(--paper);color:var(--ink)}
+.s-card{border-color:var(--ink)}
+.photo{border-radius:4px}
+.avatar{border-radius:4px}
+@media(max-width:600px){.greet{font-size:30px}.ring{justify-self:start;width:120px}}
+@supports (animation-timeline:view()){
+  [data-page=home] .band .wrap{animation:reveal linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+  @keyframes reveal{from{opacity:0;transform:translateY(40px)}}
+}
+</style>
+<!--HERO-->
+  <div class="wrap hero">
+    <div class="greet" aria-hidden="true"><span>Shalom</span><span>Willkommen</span><span>Ласкаво просимо</span><span>Welcome</span><span>שלום</span><span>Shalom</span></div>
+    <h1 data-i18n="hero.title">Ein Haus des Gebets für alle Völker</h1>
+    <div class="hero-row">
+      <div>
+        <span class="kicker" data-i18n="hero.kicker">Messianische Gemeinde in Stuttgart</span>
+        <p class="sub" style="margin-top:10px" data-i18n="hero.sub"></p>
+        <div class="ctas">
+          <a class="btn fill" href="#meet" data-i18n="hero.cta">Gottesdienst besuchen</a>
+          <a class="btn" href="#donate" data-i18n="hero.donate">Spenden</a>
+        </div>
+      </div>
+      <svg class="ring" viewBox="0 0 200 200" aria-hidden="true">
+        <circle cx="100" cy="100" r="92" fill="none" stroke="#d4ac5c" stroke-width="3" transform="rotate(-90 100 100)"/>
+        <text x="100" y="118" text-anchor="middle" font-family="Frank Ruhl Libre, serif" font-weight="700" font-size="56" fill="#0f0f0f">יד אל</text>
+      </svg>
+    </div>
+  </div>
+  <div class="marquee" aria-hidden="true"><div>
+    <span>Ein Haus des Gebets <b>für alle Völker</b></span><span>Дім молитви <b>для всіх народів</b></span><span>A house of prayer <b>for all nations</b></span><span>בית תפילה <b>לכל העמים</b></span>
+    <span>Ein Haus des Gebets <b>für alle Völker</b></span><span>Дім молитви <b>для всіх народів</b></span><span>A house of prayer <b>for all nations</b></span><span>בית תפילה <b>לכל העמים</b></span>
+  </div></div>
+<!--BODY-->
+t-modern

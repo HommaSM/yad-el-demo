@@ -1,0 +1,74 @@
+<!--HEAD-->
+<title>YAD EL · Abendlicht</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Frank+Ruhl+Libre:wght@700&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#14100c;--surface:#1f1812;--paper:#1a140f;--ink:#f3e9d6;--soft:#bcab90;--line:#3a2d21;
+  --accent:#e0b05a;--accent2:#f3d496;--on-accent:#1a1209;--tint:#2d2217;
+  --dark:#0c0906;--on-dark:#f3e9d6;--dark-soft:#a8977c;--dark-line:#33271c;
+  --fh:Prata,Georgia,serif;--fb:"Nunito Sans",system-ui,sans-serif;--hw:400;--head-bg:rgba(20,16,12,.86)}
+.hero{position:relative;overflow:hidden;text-align:center;padding:clamp(48px,7vw,96px) max(5vw,16px) clamp(64px,8vw,112px);background:radial-gradient(60% 55% at 50% 38%,#4a3419 0%,#24190f 45%,#14100c 75%)}
+.hero h1{font-size:clamp(44px,6.4vw,86px);max-width:15ch;margin:18px auto 22px}
+.hero .sub{max-width:56ch;margin:0 auto;color:var(--soft);font-size:18px}
+.hero .ctas{justify-content:center}
+.menorah{width:min(420px,80vw);display:block;margin:0 auto}
+.flame{transform-box:fill-box;transform-origin:50% 100%;animation:flicker 2.4s ease-in-out infinite}
+.flame:nth-of-type(2n){animation-duration:3.1s;animation-delay:-.7s}
+.flame:nth-of-type(3n){animation-duration:2.7s;animation-delay:-1.3s}
+@keyframes flicker{0%,100%{transform:scale(1,1) skewX(0)}30%{transform:scale(.92,1.08) skewX(-3deg)}60%{transform:scale(1.05,.94) skewX(2deg)}}
+.halo{animation:breathe 6s ease-in-out infinite;transform-origin:50% 50%;transform-box:fill-box}
+@keyframes breathe{50%{opacity:.55;transform:scale(1.08)}}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.12s}.d2{animation-delay:.24s}.d3{animation-delay:.36s}.d4{animation-delay:.48s}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+.dust{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(1.5px 1.5px at 12% 30%,#f3d496 50%,transparent 51%),radial-gradient(1.5px 1.5px at 82% 22%,#f3d496 50%,transparent 51%),radial-gradient(1px 1px at 66% 70%,#e0b05a 50%,transparent 51%),radial-gradient(1px 1px at 28% 78%,#e0b05a 50%,transparent 51%),radial-gradient(1.5px 1.5px at 48% 12%,#f3d496 50%,transparent 51%);animation:drift 14s linear infinite alternate;opacity:.7}
+@keyframes drift{to{transform:translateY(-40px)}}
+.tiles-band{background:var(--bg)}
+.tile{background:linear-gradient(180deg,#221a13,#1a140f)}
+.tile:hover{box-shadow:0 0 0 1px var(--accent),0 20px 50px -20px rgba(224,176,90,.35)}
+.tile[href="#donate"]{background:linear-gradient(160deg,#f0c06a,#c8913a)}
+.verse{background:var(--paper)}
+.s-thumb{background:radial-gradient(circle at 50% 40%,#5a3f1c,#1a120a);color:var(--accent2)}
+.s-card[data-type=audio] .s-thumb{background:radial-gradient(circle at 50% 40%,#e9bd6c,#a8792a);color:#1a1209}
+.n-card{border-color:var(--accent)}
+.btn:hover{background:var(--accent2);border-color:var(--accent2);color:#1a1209}
+.dark{border:1px solid var(--line)}
+.cta-band{background:radial-gradient(70% 120% at 50% 0%,#3a2814,#0c0906)}
+</style>
+<!--HERO-->
+  <div class="hero">
+    <div class="dust" aria-hidden="true"></div>
+    <svg class="menorah rise" viewBox="0 0 420 210" aria-hidden="true">
+      <defs>
+        <radialGradient id="fl" cx="50%" cy="70%" r="60%"><stop offset="0" stop-color="#fff4cf"/><stop offset=".55" stop-color="#f3c25e"/><stop offset="1" stop-color="#d0802a"/></radialGradient>
+        <radialGradient id="hl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f3c25e" stop-opacity=".45"/><stop offset="1" stop-color="#f3c25e" stop-opacity="0"/></radialGradient>
+        <linearGradient id="gm" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f3d496"/><stop offset="1" stop-color="#9a6a24"/></linearGradient>
+      </defs>
+      <ellipse class="halo" cx="210" cy="60" rx="200" ry="70" fill="url(#hl)"/>
+      <g fill="none" stroke="url(#gm)" stroke-width="7" stroke-linecap="round">
+        <path d="M210 70v110"/>
+        <path d="M150 70v20a60 60 0 0 0 120 0V70"/>
+        <path d="M100 70v20a110 110 0 0 0 220 0V70"/>
+        <path d="M50 70v20a160 160 0 0 0 320 0V70"/>
+        <path d="M170 196h80"/>
+      </g>
+      <g fill="url(#fl)">
+        <path class="flame" d="M50 62c-11-8-8-22 0-34 8 12 11 26 0 34z"/>
+        <path class="flame" d="M100 62c-11-8-8-22 0-34 8 12 11 26 0 34z"/>
+        <path class="flame" d="M150 62c-11-8-8-22 0-34 8 12 11 26 0 34z"/>
+        <path class="flame" d="M210 62c-13-9-9-25 0-38 9 13 13 29 0 38z"/>
+        <path class="flame" d="M270 62c-11-8-8-22 0-34 8 12 11 26 0 34z"/>
+        <path class="flame" d="M320 62c-11-8-8-22 0-34 8 12 11 26 0 34z"/>
+        <path class="flame" d="M370 62c-11-8-8-22 0-34 8 12 11 26 0 34z"/>
+      </g>
+    </svg>
+    <span class="kicker rise d1" style="display:block;margin-top:12px" data-i18n="hero.kicker">Messianische Gemeinde in Stuttgart</span>
+    <h1 class="rise d2" data-i18n="hero.title">Ein Haus des Gebets für alle Völker</h1>
+    <p class="sub rise d3" data-i18n="hero.sub"></p>
+    <div class="ctas rise d4">
+      <a class="btn fill" href="#meet" data-i18n="hero.cta">Gottesdienst besuchen</a>
+      <a class="btn" href="#donate" data-i18n="hero.donate">Spenden</a>
+    </div>
+  </div>
+<!--BODY-->
+t-abend

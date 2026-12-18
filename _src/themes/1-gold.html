@@ -1,0 +1,47 @@
+<!--HEAD-->
+<title>YAD EL · Gold und Licht</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Frank+Ruhl+Libre:wght@700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fffdf8;--surface:#fff;--paper:#f6efe1;--ink:#2a1e14;--soft:#6b5a48;--line:#e8dcc4;
+  --accent:#8a6220;--accent2:#d9b36a;--on-accent:#fff;--tint:#fbf3e2;
+  --dark:#2a1e14;--on-dark:#f6efe1;--dark-soft:#cbbba3;--dark-line:#4a3a2b;
+  --fh:"Cormorant Garamond",Georgia,serif;--fb:Manrope,system-ui,sans-serif;--head-bg:rgba(255,253,248,.94)}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:48px;align-items:center;padding-block:clamp(40px,6vw,80px)}
+.hero h1{font-size:clamp(44px,6vw,80px);margin:14px 0 22px}
+.hero .sub{font-size:18px;color:var(--soft);max-width:52ch}
+.sun{position:relative;aspect-ratio:1;max-width:520px;width:100%;justify-self:center}
+.sun svg{width:100%;height:100%;display:block}
+.sun .mark{position:absolute;inset:0;display:grid;place-items:center;font:700 clamp(84px,12vw,160px)/1 "Frank Ruhl Libre",serif;color:#a8792a;text-shadow:0 2px 0 #fff}
+.s-thumb{background:linear-gradient(150deg,#3a2a1c,#7a5a30)}
+.s-card[data-type=audio] .s-thumb{background:linear-gradient(150deg,#d9b36a,#a8792a);color:#fff}
+.photo{background:linear-gradient(160deg,#efe2c8,#d9c19a);border:0}
+.avatar{background:radial-gradient(circle at 35% 30%,#f3e3bf,#c9a35d);border:0}
+</style>
+<!--HERO-->
+  <div class="wrap hero">
+    <div>
+      <span class="kicker" data-i18n="hero.kicker">Messianische Gemeinde in Stuttgart</span>
+      <h1 data-i18n="hero.title">Ein Haus des Gebets für alle Völker</h1>
+      <p class="sub" data-i18n="hero.sub"></p>
+      <div class="ctas">
+        <a class="btn fill" href="#meet" data-i18n="hero.cta">Gottesdienst besuchen</a>
+        <a class="btn" href="#donate" data-i18n="hero.donate">Spenden</a>
+      </div>
+    </div>
+    <div class="sun" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <defs><radialGradient id="g1" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff6df"/><stop offset=".6" stop-color="#f3e0b4"/><stop offset="1" stop-color="#f3e0b4" stop-opacity="0"/></radialGradient></defs>
+        <circle cx="200" cy="200" r="200" fill="url(#g1)"/>
+        <g stroke="#d9b36a" stroke-width="1.2" opacity=".7">
+          <line x1="200" y1="8" x2="200" y2="70"/><line x1="200" y1="330" x2="200" y2="392"/><line x1="8" y1="200" x2="70" y2="200"/><line x1="330" y1="200" x2="392" y2="200"/>
+          <line x1="64" y1="64" x2="108" y2="108"/><line x1="292" y1="292" x2="336" y2="336"/><line x1="336" y1="64" x2="292" y2="108"/><line x1="108" y1="292" x2="64" y2="336"/>
+        </g>
+        <circle cx="200" cy="200" r="128" fill="none" stroke="#a8792a" stroke-width="1.5"/>
+        <circle cx="200" cy="200" r="138" fill="none" stroke="#d9b36a" stroke-width=".8"/>
+      </svg>
+      <span class="mark">יד אל</span>
+    </div>
+  </div>
+<!--BODY-->
+t-gold

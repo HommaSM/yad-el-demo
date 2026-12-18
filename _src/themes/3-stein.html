@@ -1,0 +1,64 @@
+<!--HEAD-->
+<title>YAD EL · Jerusalemer Stein</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Frank+Ruhl+Libre:wght@700&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f1e7d6;--surface:#fbf6ec;--paper:#e8dbc4;--ink:#3a291e;--soft:#6a5444;--line:#d7c5a8;
+  --accent:#9b4426;--accent2:#c98a5a;--on-accent:#fff;--tint:#f1dccb;
+  --dark:#525a30;--on-dark:#f7f1e2;--dark-soft:#dcd8bf;--dark-line:#6c7444;
+  --fh:Lora,Georgia,serif;--fb:Montserrat,system-ui,sans-serif;--r:10px;--br:10px;--head-bg:rgba(241,231,214,.94)}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:40px;align-items:end;padding-top:clamp(36px,5vw,64px)}
+.hero-text{padding-bottom:clamp(40px,6vw,88px)}
+.hero h1{font-size:clamp(42px,5.8vw,76px);margin:14px 0 22px}
+.hero .sub{color:var(--soft);font-size:18px;max-width:52ch}
+.gate{width:100%;max-width:560px;justify-self:center;display:block}
+.photo{border-radius:999px 999px var(--r) var(--r);aspect-ratio:3/4;max-height:520px;background:linear-gradient(180deg,#e7cfae,#c9a27a);border:0;color:#5a4232}
+.s-thumb{border-radius:0;background:linear-gradient(180deg,#9b4426,#6e2f1a)}
+.s-card[data-type=audio] .s-thumb{background:linear-gradient(180deg,#6c7444,#525a30);color:#f7f1e2}
+.tile .t-ico{border-radius:999px 999px 8px 8px}
+.tiles-band{background:var(--paper)}
+.verse{background:var(--dark);color:var(--on-dark)}
+.verse cite{color:var(--accent2)}
+.n-card{border-color:var(--accent)}
+.avatar{border-radius:999px 999px 10px 10px;height:84px;background:linear-gradient(180deg,#e7cfae,#c9a27a);border:0}
+</style>
+<!--HERO-->
+  <div class="wrap hero">
+    <div class="hero-text">
+      <span class="kicker" data-i18n="hero.kicker">Messianische Gemeinde in Stuttgart</span>
+      <h1 data-i18n="hero.title">Ein Haus des Gebets für alle Völker</h1>
+      <p class="sub" data-i18n="hero.sub"></p>
+      <div class="ctas">
+        <a class="btn fill" href="#meet" data-i18n="hero.cta">Gottesdienst besuchen</a>
+        <a class="btn" href="#donate" data-i18n="hero.donate">Spenden</a>
+      </div>
+    </div>
+    <svg class="gate" viewBox="0 0 520 520" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f6d9a8"/><stop offset="1" stop-color="#e8a86a"/></linearGradient>
+        <linearGradient id="stone" x1="0" x2="1"><stop offset="0" stop-color="#e2cfae"/><stop offset="1" stop-color="#cdb48c"/></linearGradient>
+        <linearGradient id="stone2" x1="0" x2="1"><stop offset="0" stop-color="#d4bd97"/><stop offset="1" stop-color="#bda17a"/></linearGradient>
+      </defs>
+      <path d="M40 520V230a220 220 0 0 1 440 0v290z" fill="url(#stone)"/>
+      <g stroke="#bfa47c" stroke-width="2" opacity=".6">
+        <path d="M40 300h440M40 370h440M40 440h440M160 230v70M360 230v70M100 300v70M260 300v70M420 300v70M160 370v70M360 370v70M100 440v80M260 440v80M420 440v80"/>
+      </g>
+      <path d="M110 520V250a150 150 0 0 1 300 0v270z" fill="url(#stone2)"/>
+      <path d="M150 520V262a110 110 0 0 1 220 0v258z" fill="url(#sky)"/>
+      <circle cx="260" cy="300" r="46" fill="#fff1d6" opacity=".9"/>
+      <path d="M150 520c40-70 90-96 110-96s70 26 110 96z" fill="#b98d5e" opacity=".7"/>
+      <path d="M150 520c30-40 60-56 80-56s50 16 80 56z" fill="#9b4426" opacity=".35"/>
+      <text x="260" y="196" text-anchor="middle" font-family="Frank Ruhl Libre, serif" font-weight="700" font-size="54" fill="#9b4426">יד אל</text>
+      <g fill="none" stroke="#525a30" stroke-width="3" stroke-linecap="round">
+        <path d="M420 140c-30 10-60 40-70 80"/>
+      </g>
+      <g fill="#6c7444">
+        <ellipse cx="404" cy="152" rx="16" ry="6" transform="rotate(-30 404 152)"/>
+        <ellipse cx="384" cy="170" rx="16" ry="6" transform="rotate(20 384 170)"/>
+        <ellipse cx="370" cy="190" rx="16" ry="6" transform="rotate(-40 370 190)"/>
+        <ellipse cx="360" cy="210" rx="14" ry="5" transform="rotate(30 360 210)"/>
+      </g>
+    </svg>
+  </div>
+<!--BODY-->
+t-stein

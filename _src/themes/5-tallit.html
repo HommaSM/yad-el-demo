@@ -1,0 +1,49 @@
+<!--HEAD-->
+<title>YAD EL · Tallit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600;700&family=Frank+Ruhl+Libre:wght@700&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--surface:#fff;--paper:#eef2fa;--ink:#13203a;--soft:#4d5a72;--line:#dbe2ef;
+  --accent:#1d4b9a;--accent2:#c9a24a;--on-accent:#fff;--tint:#e6edf9;
+  --dark:#13284f;--on-dark:#f3f6fc;--dark-soft:#b3c0da;--dark-line:#2c4373;
+  --fh:"EB Garamond",Georgia,serif;--fb:Rubik,system-ui,sans-serif;--r:16px;--head-bg:rgba(255,255,255,.94)}
+.hero{text-align:center;background:#fff}
+.stripes{height:clamp(48px,7vw,84px);background:linear-gradient(180deg,#fff 0 12%,var(--accent) 12% 40%,#fff 40% 52%,var(--accent) 52% 62%,#fff 62% 72%,var(--accent2) 72% 78%,#fff 78%)}
+.stripes.b{transform:scaleY(-1)}
+.hero-in{padding:clamp(36px,5vw,64px) max(5vw,16px)}
+.he-big{font:700 clamp(56px,9vw,120px)/1 "Frank Ruhl Libre",serif;color:var(--accent)}
+.hero h1{font-size:clamp(42px,6vw,80px);max-width:16ch;margin:18px auto 20px;color:var(--ink)}
+.hero .sub{max-width:58ch;margin:0 auto;color:var(--soft);font-size:18px}
+.hero .ctas{justify-content:center}
+.langs-row{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:22px}
+.langs-row span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--soft)}
+.fringe{height:44px;background:repeating-linear-gradient(90deg,transparent 0 14px,#c9cfdc 14px 15px,transparent 15px 22px,#dfe4ee 22px 23px);-webkit-mask:linear-gradient(#000,transparent);mask:linear-gradient(#000,transparent)}
+.tiles-band{background:var(--paper)}
+.tile{border-color:#cfd9ec}
+.tile[href="#donate"]{background:var(--accent);border-color:var(--accent)}
+.verse{background:var(--dark);color:var(--on-dark)}
+.verse cite{color:var(--accent2)}
+.s-thumb{background:linear-gradient(180deg,var(--accent) 0 30%,#fff 30% 38%,var(--accent) 38% 46%,#13284f 46%);color:#fff}
+.s-card[data-type=audio] .s-thumb{background:linear-gradient(180deg,var(--accent2) 0 20%,#fff 20% 26%,var(--accent2) 26% 32%,#f4ecd8 32%);color:var(--ink)}
+.n-card{border-color:var(--accent)}
+.photo{background:linear-gradient(180deg,#fff 0 20%,var(--tint) 20%);border:1px solid var(--line)}
+</style>
+<!--HERO-->
+  <div class="hero">
+    <div class="stripes" aria-hidden="true"></div>
+    <div class="hero-in">
+      <div class="he-big" aria-hidden="true">יד אל</div>
+      <span class="kicker" style="display:block;margin-top:12px" data-i18n="hero.kicker">Messianische Gemeinde in Stuttgart</span>
+      <h1 data-i18n="hero.title">Ein Haus des Gebets für alle Völker</h1>
+      <p class="sub" data-i18n="hero.sub"></p>
+      <div class="ctas">
+        <a class="btn fill" href="#meet" data-i18n="hero.cta">Gottesdienst besuchen</a>
+        <a class="btn" href="#donate" data-i18n="hero.donate">Spenden</a>
+      </div>
+      <div class="langs-row" aria-hidden="true"><span>Shalom</span><span>Willkommen</span><span>Ласкаво просимо</span><span>Welcome</span><span>שלום</span></div>
+    </div>
+    <div class="stripes b" aria-hidden="true"></div>
+    <div class="fringe" aria-hidden="true"></div>
+  </div>
+<!--BODY-->
+t-tallit
