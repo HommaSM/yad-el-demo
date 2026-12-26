@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.css">
+<link rel="stylesheet" href="../shared/motion.css">
 <title>YAD EL · Tallit</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600;700&family=Frank+Ruhl+Libre:wght@700&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
@@ -13,7 +15,9 @@
   --dark:#13284f;--on-dark:#f3f6fc;--dark-soft:#b3c0da;--dark-line:#2c4373;
   --fh:"EB Garamond",Georgia,serif;--fb:Rubik,system-ui,sans-serif;--r:16px;--head-bg:rgba(255,255,255,.94)}
 .hero{text-align:center;background:#fff}
-.stripes{height:clamp(48px,7vw,84px);background:linear-gradient(180deg,#fff 0 12%,var(--accent) 12% 40%,#fff 40% 52%,var(--accent) 52% 62%,#fff 62% 72%,var(--accent2) 72% 78%,#fff 78%)}
+.stripes{position:relative;height:clamp(48px,7vw,84px)}
+.stripes i{position:absolute;left:0;right:0;background:var(--accent)}
+.stripes i:nth-child(1){top:12%;height:28%}.stripes i:nth-child(2){top:52%;height:10%}.stripes i:nth-child(3){top:72%;height:6%;background:var(--accent2)}.stripes i:nth-child(4){top:2%;height:3%;background:var(--accent2)}
 .stripes.b{transform:scaleY(-1)}
 .hero-in{padding:clamp(36px,5vw,64px) max(5vw,16px)}
 .he-big{font:700 clamp(56px,9vw,120px)/1 "Frank Ruhl Libre",serif;color:var(--accent)}
@@ -22,7 +26,10 @@
 .hero .ctas{justify-content:center}
 .langs-row{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:22px}
 .langs-row span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--soft)}
-.fringe{height:44px;background:repeating-linear-gradient(90deg,transparent 0 14px,#c9cfdc 14px 15px,transparent 15px 22px,#dfe4ee 22px 23px);-webkit-mask:linear-gradient(#000,transparent);mask:linear-gradient(#000,transparent)}
+.fringe{height:56px;display:flex;justify-content:space-between;overflow:hidden;padding:0 8px}
+.fringe i{width:2px;height:100%;transform-origin:50% 0;background:linear-gradient(#aeb8cc,#dfe4ee 70%,transparent)}
+.fringe i:nth-child(8n+4){background:linear-gradient(var(--accent),transparent)}
+@media(max-width:700px){.fringe i:nth-child(2n){display:none}}
 .tiles-band{background:var(--paper)}
 .tile{border-color:#cfd9ec}
 .tile[href="#donate"]{background:var(--accent);border-color:var(--accent)}
@@ -56,7 +63,7 @@
 <!-- HOME -->
 <section data-page="home">
   <div class="hero">
-    <div class="stripes" aria-hidden="true"></div>
+    <div class="stripes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
     <div class="hero-in">
       <div class="he-big" aria-hidden="true">יד אל</div>
       <span class="kicker" style="display:block;margin-top:12px" data-i18n="hero.kicker">Messianische Gemeinde in Stuttgart</span>
@@ -68,8 +75,8 @@
       </div>
       <div class="langs-row" aria-hidden="true"><span>Shalom</span><span>Willkommen</span><span>Ласкаво просимо</span><span>Welcome</span><span>שלום</span></div>
     </div>
-    <div class="stripes b" aria-hidden="true"></div>
-    <div class="fringe" aria-hidden="true"></div>
+    <div class="stripes b" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="fringe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   </div>
   <div class="band tiles-band">
     <div class="wrap">
@@ -262,5 +269,10 @@
   </div>
 </footer>
 <script src="../shared/site.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"></script>
+<script src="../shared/motion.js"></script>
 </body>
 </html>
