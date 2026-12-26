@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.css">
+<link rel="stylesheet" href="../shared/motion.css">
 <title>YAD EL · Abendlicht</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Prata&family=Frank+Ruhl+Libre:wght@700&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
@@ -18,8 +20,8 @@
 .hero .ctas{justify-content:center}
 .menorah{width:min(420px,80vw);display:block;margin:0 auto}
 .flame{transform-box:fill-box;transform-origin:50% 100%;animation:flicker 2.4s ease-in-out infinite}
-.flame:nth-of-type(2n){animation-duration:3.1s;animation-delay:-.7s}
-.flame:nth-of-type(3n){animation-duration:2.7s;animation-delay:-1.3s}
+.flame-wrap:nth-of-type(2n) .flame{animation-duration:3.1s;animation-delay:-.7s}
+.flame-wrap:nth-of-type(3n) .flame{animation-duration:2.7s;animation-delay:-1.3s}
 @keyframes flicker{0%,100%{transform:scale(1,1) skewX(0)}30%{transform:scale(.92,1.08) skewX(-3deg)}60%{transform:scale(1.05,.94) skewX(2deg)}}
 .halo{animation:breathe 6s ease-in-out infinite;transform-origin:50% 50%;transform-box:fill-box}
 @keyframes breathe{50%{opacity:.55;transform:scale(1.08)}}
@@ -79,13 +81,13 @@
         <path d="M170 196h80"/>
       </g>
       <g fill="url(#fl)">
-        <path class="flame" d="M50 62c-11-8-8-22 0-34 8 12 11 26 0 34z"/>
-        <path class="flame" d="M100 62c-11-8-8-22 0-34 8 12 11 26 0 34z"/>
-        <path class="flame" d="M150 62c-11-8-8-22 0-34 8 12 11 26 0 34z"/>
-        <path class="flame" d="M210 62c-13-9-9-25 0-38 9 13 13 29 0 38z"/>
-        <path class="flame" d="M270 62c-11-8-8-22 0-34 8 12 11 26 0 34z"/>
-        <path class="flame" d="M320 62c-11-8-8-22 0-34 8 12 11 26 0 34z"/>
-        <path class="flame" d="M370 62c-11-8-8-22 0-34 8 12 11 26 0 34z"/>
+        <g class="flame-wrap"><path class="flame" d="M50 62c-11-8-8-22 0-34 8 12 11 26 0 34z"/></g>
+        <g class="flame-wrap"><path class="flame" d="M100 62c-11-8-8-22 0-34 8 12 11 26 0 34z"/></g>
+        <g class="flame-wrap"><path class="flame" d="M150 62c-11-8-8-22 0-34 8 12 11 26 0 34z"/></g>
+        <g class="flame-wrap"><path class="flame" d="M210 62c-13-9-9-25 0-38 9 13 13 29 0 38z"/></g>
+        <g class="flame-wrap"><path class="flame" d="M270 62c-11-8-8-22 0-34 8 12 11 26 0 34z"/></g>
+        <g class="flame-wrap"><path class="flame" d="M320 62c-11-8-8-22 0-34 8 12 11 26 0 34z"/></g>
+        <g class="flame-wrap"><path class="flame" d="M370 62c-11-8-8-22 0-34 8 12 11 26 0 34z"/></g>
       </g>
     </svg>
     <span class="kicker rise d1" style="display:block;margin-top:12px" data-i18n="hero.kicker">Messianische Gemeinde in Stuttgart</span>
@@ -287,5 +289,10 @@
   </div>
 </footer>
 <script src="../shared/site.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"></script>
+<script src="../shared/motion.js"></script>
 </body>
 </html>
