@@ -1,0 +1,15 @@
+/* Motion layer. Everything here is scoped to html.motion, so the pages stay complete without JS or with reduced motion. */
+html.motion [data-page]:not([hidden]){animation:none}
+.progress{position:fixed;left:0;top:0;height:3px;width:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));transform-origin:0 50%;transform:scaleX(0);z-index:30;pointer-events:none}
+.curtain{position:fixed;inset:0;z-index:25;pointer-events:none;background:var(--accent);visibility:hidden;display:grid;place-items:center;color:var(--on-accent);font:700 clamp(64px,14vw,160px) "Frank Ruhl Libre",serif}
+header{transition:box-shadow .3s}
+header.scrolled{box-shadow:0 14px 34px -22px rgba(0,0,0,.55)}
+html.motion .tile,html.motion .s-card,html.motion .don-box{background-image:radial-gradient(280px circle at var(--mx,-300px) var(--my,-300px),color-mix(in srgb,var(--accent2) 22%,transparent),transparent 70%)}
+html.motion .tile[href="#donate"]{background-color:var(--accent)}
+.t-ico{transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.tile:hover .t-ico{transform:scale(1.12) rotate(-6deg)}
+.s-thumb{overflow:hidden}
+.s-thumb svg{transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.s-card:hover .s-thumb svg{transform:scale(1.35)}
+.fx-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+html.motion .rise{animation:none}

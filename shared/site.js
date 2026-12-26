@@ -237,6 +237,7 @@ const LISTS = {
   where: t => t.don.where.map(([l, p]) => `<li class="bar"><div class="bar-top"><span>${esc(l)}</span><b>${p}%</b></div><div class="bar-track"><i style="width:${p}%"></i></div></li>`).join('')
 };
 
+const emit = n => document.dispatchEvent(new Event(n));
 const state = { lang: 'de', freq: 'once', amt: 50, filter: 'all', query: '' };
 const dict = () => T[state.lang];
 
@@ -253,6 +254,7 @@ function applyFilter(f) {
   });
   const empty = document.getElementById('s-empty');
   if (empty) empty.hidden = shown > 0;
+  emit('yadel:filter');
 }
 
 // Each <section data-page="…"> is one page; the URL hash picks it (#sermons, #donate …).
@@ -269,6 +271,7 @@ function route() {
   document.body.dataset.current = target.dataset.page;
   document.body.classList.remove('nav-open');
   window.scrollTo(0, 0);
+  emit('yadel:page');
 }
 addEventListener('hashchange', route);
 
@@ -281,6 +284,7 @@ function updateDonation() {
 }
 
 function applyLang(lang) {
+  emit('yadel:before-lang');
   state.lang = LANGS.includes(lang) ? lang : 'de';
   const d = dict();
   document.documentElement.lang = state.lang;
@@ -292,6 +296,7 @@ function applyLang(lang) {
   applyFilter(state.filter);
   updateDonation();
   try { localStorage.setItem(KEY, state.lang); } catch (e) { /* storage unavailable: language just isn't remembered */ }
+  emit('yadel:lang');
 }
 
 function show(el, text) {
