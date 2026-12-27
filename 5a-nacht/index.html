@@ -39,9 +39,28 @@
 .s-card[data-type=audio] .s-thumb{background:linear-gradient(180deg,var(--accent2) 0 20%,#fff 20% 26%,var(--accent2) 26% 32%,#f4ecd8 32%);color:var(--ink)}
 .n-card{border-color:var(--accent)}
 .photo{background:linear-gradient(180deg,#fff 0 20%,var(--tint) 20%);border:1px solid var(--line)}
+:root{--r:4px;--br:4px}
+.hero{text-align:left}
+.hero .wrap{padding-top:clamp(40px,6vw,88px);padding-bottom:clamp(40px,6vw,88px)}
+.hero h1{margin:12px 0 20px;max-width:14ch;line-height:1.02;font-weight:600;text-wrap:balance}
+.hero .sub{margin:0;max-width:46ch}
+.hero .ctas{justify-content:flex-start}
+.kicker{font-weight:500}
+.btn,.don-box .btn{font-weight:500}
+.langs,.langs button,.chips button,.seg,.seg button,.amts button,input,textarea,.don-box,.dark,.s-card,.photo,.map,.ok{border-radius:4px}
+.when h2{font-size:22px;margin:0 0 4px}
+.when .row{grid-template-columns:1fr auto;gap:2px 16px}
+.when .r-what{grid-column:1/-1;color:var(--soft)}
+.when .r-time{font-variant-numeric:tabular-nums}
+.say{margin:0}.say blockquote{margin:0;font:500 clamp(24px,2.6vw,34px)/1.3 var(--fh)}
+.say figcaption{margin-top:12px;color:var(--soft);font-size:15px}
+.split{display:grid;gap:clamp(32px,6vw,96px);grid-template-columns:minmax(0,7fr) minmax(0,4fr);align-items:end}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+
 :root{--bg:#0d1b38;--surface:#142750;--paper:#102043;--ink:#f3f6fc;--soft:#b3c0da;--line:#2c4373;
-  --accent:#d9b45c;--accent2:#f0d9a0;--on-accent:#0d1b38;--tint:#1c325f;--dark:#081229;--head-bg:rgba(13,27,56,.94)}
+  --accent:#d9b45c;--accent2:#f0d9a0;--on-accent:#0d1b38;--tint:#1c325f;--dark:#081229;--head-bg:rgba(13,27,56,.96)}
 .hero{background:#0d1b38}
+.stripes{height:clamp(28px,4vw,48px)}
 .stripes i{background:#e9eefa}
 .stripes i:nth-child(3),.stripes i:nth-child(4){background:#d9b45c}
 .fringe i{background:linear-gradient(#e9eefa,#8796b8 70%,transparent)}
@@ -69,22 +88,10 @@
 <main>
 <!-- HOME -->
 <section data-page="home">
-  <div class="hero">
-    <div class="stripes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-    <div class="hero-in">
-      <div class="he-big" aria-hidden="true">יד אל</div>
-      <span class="kicker" style="display:block;margin-top:12px" data-i18n="hero.kicker">Messianische Gemeinde in Stuttgart</span>
-      <h1 data-i18n="hero.title">Ein Haus des Gebets für alle Völker</h1>
-      <p class="sub" data-i18n="hero.sub"></p>
-      <div class="ctas">
+  <div class="hero"><div class="stripes" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="wrap split"><div class="t"><span class="kicker" data-i18n="hero.kicker">Messianische Gemeinde in Stuttgart</span><h1 data-i18n="hero.title">Ein Haus des Gebets für alle Völker</h1><p class="sub" data-i18n="hero.sub"></p><div class="ctas">
         <a class="btn fill" href="#meet" data-i18n="hero.cta">Gottesdienst besuchen</a>
         <a class="btn" href="#donate" data-i18n="hero.donate">Spenden</a>
-      </div>
-      <div class="langs-row" aria-hidden="true"><span>Shalom</span><span>Willkommen</span><span>Ласкаво просимо</span><span>Welcome</span><span>שלום</span></div>
-    </div>
-    <div class="stripes b" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-    <div class="fringe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-  </div>
+      </div></div><div class="when"><h2 data-i18n="nav.meet">Gottesdienste</h2><ul class="rows" data-list="schedule"></ul><p class="sample" data-i18n="sample"></p></div></div><div class="fringe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
   <div class="band tiles-band">
     <div class="wrap">
       <h2 data-i18n="home.tilesT">Was möchtest du tun?</h2>
